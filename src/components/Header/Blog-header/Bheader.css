@@ -1,0 +1,16 @@
+#blog-header{
+     background-image: url('b19.jpg');
+     width: 100%;
+     height: 40vh;
+     background-size: cover;
+     display: flex;
+     justify-content: center;
+     text-align: center;
+     flex-direction: column;
+     padding: 14px;
+    }
+#blog-header h2,
+#blog-header p {
+    color: #fff;
+
+}
